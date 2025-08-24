@@ -1,0 +1,439 @@
+body{
+    margin:0px;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 20px;
+}
+
+.green {
+    font-family: 'Kalam', cursive;
+    color: #95D850;
+    text-align: center;
+    font-size: 28px;
+    /* margin-top: 30%;                    change */
+}
+
+.black {
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Righteous', cursive;
+    /* margin: 0 0 0 0;                  own */
+}
+
+#heading{
+    margin-top: 30%;
+}
+
+#Part2{
+    img {
+        width: 100%;
+        height: 60vh;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
+
+#Part3{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    height: 100vh;
+
+    #Part3-img{
+        img{
+            width: 100%;
+            height: 100vh;
+            vertical-align: middle;
+            margin-right: 20%;
+            margin-left: 5%;
+        }
+    }
+    #Part-content{
+        margin-left: 10%;
+        text-align: center;
+        margin-top: 10%;
+    }
+}
+
+#Part4{
+    background-color:  #f6f2f2;
+    /* height: 400px; */
+
+    .Part4-boxes{
+        display: flex;
+        /* margin: 1%; */
+        margin-left: 5%;
+        margin-right: 5%;
+
+        .Part4-box{
+            border-radius: 2%;
+            box-shadow: 5px 5px 10px gray;
+            padding: 2px;
+            background-color: white;
+            height: 10%;
+            margin: 2%;
+
+            h4{
+                font-size: 20px;
+                margin-left: 3%;
+            }
+
+            p{
+                font-size: 20px;
+                text-align: left;
+                padding:1%;
+                margin-left: 1%;
+            }
+        }
+    }
+}
+
+#Part5{
+    .Part5-product{
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .Part5-product1{
+        border: 1px solid rgb(218, 217, 217);
+        border-radius: 2%;
+        margin-bottom: 2%;
+        height:60%;
+        width:20%;
+        justify-content: space-evenly;
+
+        /* .content{
+            align-items: center;
+        } */
+
+        p{
+            padding: 5%;
+            font-size: 25px;
+            font-weight: bold;
+            text-align: center;
+            text-wrap:wrap;
+            margin: 0px;
+        }
+
+        #product-image{
+           margin-left: 25%;
+           height:60%;
+           width:60%; 
+           transition: width 1s,heigth 1s;
+        }
+
+        #product-image:hover{
+            height:70%;
+            width:70%;
+        }
+
+        #rating-image{
+            margin-left: 30%;
+            height: 40%;
+            width:32%;
+            padding:3%;
+        }
+    }
+}
+
+#Part6{
+    background-color: #f8f9fa;
+    height: 85vh;
+    margin-bottom: 2%;
+
+    #center{
+        text-align: center;
+        justify-content: space-evenly;
+    }
+
+    .Part6-slide{
+        background-color: #fff;
+        margin-left: 25%;
+        margin-right: 25%;
+        box-shadow: 10px 10px 20px gray;
+        padding: 1%;
+        /* margin-top: 0; */
+        border-radius: 4%;
+
+        p{
+            font-size: 18px;
+            padding: 2%;
+        }
+    }
+
+    .imgName{
+        display: flex;
+        justify-content: center;
+    }
+
+    .imgName img{
+        border-radius: 50%;
+        width: 5%;
+    }
+
+    .imgName p{
+        text-align: left;
+        padding:1%;
+    }
+}
+
+#Part7{
+    height: 100vh;
+    width:100%;
+
+    #Part7-blogs{
+        display: flex;
+        justify-content: space-evenly;
+        height: 75%;
+        /* width: 100%; */
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    .Part7-blog1{
+        border: 1px solid rgb(214, 214, 214);
+        /* padding: 5%;   padding: 20px 10px 22px 20px;*/
+        width:30%;
+        height:80%;
+        justify-content: space-evenly;
+        margin: 1%;
+        /* margin: 5%;  margin: 20px 2% 20px 4%;*/
+        
+        p{
+            font-size: 20px;
+            text-align: center;
+        }
+
+        .date{
+            font-size: 15px;
+        }
+
+        img{
+            padding:4%;
+            /* padding-bottom: 10%; */
+            transition: width 1s, height 1s;
+            width:90%;
+            height: 70%;
+        }
+
+        img:hover{
+            width:100%;
+            height: 80%;
+            transform-style:1.2 ;
+            overflow: hidden;
+            padding:0px;
+            transition: all 0.5s ease-in-out;
+            margin: 0px;
+        }
+    }    
+}    
+
+#footer1{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(39, 37, 34);
+    width: 100%;
+    height: 60vh;
+    text-align: left;
+    h3{
+        text-align: left;
+        font-size: 24px;
+    }
+    a {
+        color: gray;
+        text-decoration: none;
+        font-size: 22px;
+    }
+    a:hover{
+        color:rgb(114, 114, 114);
+        text-decoration: underline;
+    }
+    .footer-list{
+        margin-left:5%;
+    }
+}
+#footer2 {
+    justify-content: space-around;
+    text-align: center;
+    background-color: rgb(39, 37, 34);
+    height: 5%;
+    img {
+        height: 50px;
+        width: 50px;
+    }
+}
+
+/* Media Query */
+@media (max-width:600px){
+    .d-flex{
+        margin-left: 0px;
+    }
+
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        margin:0px;
+        overflow-x: hidden;
+    }
+    .green{
+        font-size: 20px;
+        text-align: center;
+    }
+    .black{
+        font-size: 22px;
+    }
+
+    #Part2 img{
+        width: 100%;
+        height: auto;
+        display:block;
+    }
+
+    #Part3{
+        flex-direction: column;
+        height: 130vh;
+        justify-content: center;
+
+        #Part3-img {
+            img{
+                width: 100%;
+                /* height:90%; */
+                margin:0px;
+                padding:0px;
+            }
+        }
+    
+        #Part3-content{
+            text-align: center;
+            margin-top: 10%;
+            margin-top: 10%;
+            margin:0px;
+            h3{
+                padding: 0px;
+                margin: 0px;
+            }
+            
+        }
+    }
+
+    #Part4{
+        /* width:100%; */
+        justify-content: center;
+        margin-top: 15%;
+        /* padding:0px; */
+
+        .Part4-boxes{
+            flex-direction: column;
+            width:100%;
+            margin-top: 8%;
+            font-size: 16px;
+            font-weight: 100;
+            justify-content: center;
+            vertical-align: middle;
+
+            .Part4-box{
+                justify-content: center;
+                width: 85%;
+                height: 5%;
+                /* margin-left: 6%; */
+                h4 {
+                    padding-top: 1%;
+                    font-size: 18px;
+                }
+                p{
+                    font-size: 16px;
+                }
+            }
+        }
+        
+    }
+
+    #Part5{
+        margin-top: 5%;
+        /* padding: 0%; */
+
+        .Part5-product{
+            margin-top: 5%;
+            flex-direction: column;
+
+            .Part5-product1{
+                justify-content: center;
+                margin-left:10%;
+                height:40%;
+                width:80%;
+                
+                #product-image{
+                    margin-left: 30%;
+                }
+
+                #rating-image{
+                    margin-left: 40%;
+                    height: 20%;
+                    width:20%;
+                    padding:0;
+                }
+            }
+        }
+    }
+
+    #Part6{
+        /* padding: 0%; */
+        margin-top: 5%;
+        justify-content: center;;
+
+        .Part6-slide{
+            height:85%;
+            width:80%;
+            margin-left: 10%;
+            justify-content: space-evenly;
+        }
+
+        .imgName{
+            img{
+                width:8%;
+                height:4%;
+            }
+        }
+    }
+
+    #Part7{
+        margin-top: 10%;
+        height:250vh;
+
+        #Part7-blogs{
+            flex-direction: column;
+            .Part7-blog1{
+                width: 100%;
+                height:40%;
+                margin-bottom: 2%;
+
+                img{
+                    height:75%;
+                    width:100%;
+                    padding: 2%;
+                }
+
+                p{
+                    margin-top: 5%;
+                }
+            }
+        }
+    }
+
+    #footer1{
+        margin-top: 5%;
+        flex-direction: column;
+        height:200vh;
+        padding-left: 5%;
+    }
+}

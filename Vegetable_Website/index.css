@@ -1,0 +1,259 @@
+.header{
+    position:fixed;
+    background-color: #fff;
+    width:100%;
+}
+.logo p a{
+    font-size: 18px;
+    font-family: 'Righteous', cursive;
+    color:red;
+    font-weight: bold;
+    text-decoration: none;
+}
+.logo p a:visited{
+    color:black;
+}
+.navBar ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    margin-left: 15px;
+    margin-top: 10px;
+    overflow: hidden;
+    font-weight: bold;
+}
+.navBar li{
+    float:left;
+}
+.navBar li a{
+    display: block;
+    color: red;
+    text-align: center;
+    padding: 10px;
+    text-decoration: none;
+}
+.navBar li a:hover{
+    color:black;
+}
+.navBar li a:visited{
+    color:black;
+}
+.header{
+    /* float:left; */
+    display: flex;
+    background-attachment: fixed;
+}
+.search button{
+    border-color: rgb(17, 89, 17);
+    color:rgb(17, 89, 17);
+    padding:10px;
+}
+.search button:hover{
+    background-color: rgb(17, 89, 17);
+    color:#fff;
+}
+.search input:hover{
+    border:4px solid rgb(155, 155, 240);
+}
+.search input{
+    padding:10px;
+}
+.search{
+    margin-left: 580px;
+}
+#image img{
+    width:100%;
+    height:60vh;    /*height in view port */
+}
+.aboutUs{
+    display: flex;
+}
+.aboutUs img{
+    width:700px;
+}
+h3{
+    color:#95D850;
+    font-family: 'Kalam',cursive;
+    text-align: center;
+    font-size: 30px;
+    /* margin-top: 250px; */
+}
+#black{
+    text-align: center;
+    font-size: 50px;
+    margin: 0 0 0 0;
+}
+#top{
+    margin-top: 250px;
+}
+.content p{
+    text-align: center;
+    font-size: 20px;
+}
+#aboutService{
+    background-color: #f6f2f2;
+    height:400px;
+    .parent{
+        display: flex;
+        margin:1%;
+        margin-left: 80px;
+        margin-right: 80px;
+        margin-top: 40px;
+    }
+    .box{
+        box-shadow: 10px 10px 20px gray;
+        padding:5px;
+        background-color: #fff;
+        height:15%;
+        margin:2%;
+        #boxhead{
+            font-size: 20px;
+            margin-left: 3%;
+        }
+    }
+}
+
+#newProducts{
+    .newProduct1{
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+.border{
+    height: 400px;
+    width:250px;
+    border:1px solid rgb(218,217,217);
+    padding:20px;
+    border-radius: 2%;
+    margin-bottom: 2%;
+    justify-content: center;
+    text-align: center;
+
+    p{
+        font-size:25px;
+        font-weight: bold;
+        text-align:center;
+    }
+    #imghover{
+        height:200px;
+        width:150px;
+        transition: width 1s,height 1s;
+    }
+    #imghover:hover{
+        height:250px;
+        width:200px; 
+    }
+
+    #image{
+        justify-content: center;
+        height:20px;
+        width:80px;
+    }
+  }
+}
+.ourCLients{
+    justify-content: center;
+    background-color: #f7f4f4;
+    height:600px;
+    .imgName{
+        justify-content: center;
+        display:flex;
+    }
+    .imgName img{
+        width:70px;
+        height:70px;
+        border-radius: 50px;
+    }
+    .imgName p{
+        text-align: left;
+        padding:10px;
+    }
+}
+.box{
+    background-color: #fff;
+    width:700px;
+    height: 350px;
+    margin-left: 400px;
+    margin-right: 350px;
+    border: 1px solid gainsboro;
+    border-radius: 8px;
+    padding:20px;
+    text-align: center;
+}
+#ourBlog{
+    height:100vh;
+}
+#blogs{
+    display: flex;
+    justify-content: space-evenly;
+}
+.blog1{
+    border:1px solid rgb(214,214,214);
+    padding:20px 10px 20px 20px;
+    p{
+        font-size: 20px;
+        text-align: center;
+    }
+    img{
+        padding-bottom: 30px;
+        height: 250px; 
+        width: 350px;
+        transition: width 1s,height 1s;
+    }
+    img:hover{
+        height:300px;
+        width:400px;
+    }
+}
+#footer1{
+    margin-top: 50px;
+    background-color: #2f2e2e;
+    display: flex;
+    justify-content: space-evenly;
+    width:100%;
+    height:70vh;
+    a{
+        color:gray;
+        text-decoration: none;
+        font-size: 20px;
+    }
+    a:hover{
+        text-decoration: underline;
+        font-size: 21px;
+    }
+    h3{
+        text-align: left;
+    }
+}
+#footer2{
+    background-color: #2f2e2e;
+    justify-content: space-around;
+    padding-left : 40%;
+
+    img{
+        height:70px;
+        width:70px;
+    }   
+}
+@media (max-width: 600px){
+    /* #image{
+        width:80%;
+    } */
+    .aboutUsImg{
+        width:500px;
+    }
+    .aboutUs{
+        flex-direction: column;
+    }
+    #top{
+        margin-top:0;
+    }
+    .content{
+        text-align: center;
+        /* margin-left: 30%; */
+        padding-left: 40%;
+    }
+    .aboutService{
+        padding-left: 30%;
+    }
+}

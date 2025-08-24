@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vegetable Website 2</title>
+    <link rel="shortcut icon" href="./Vegetables.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="./VegeWebsite2.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l" crossorigin="anonymous">
+    <style>
+        body{
+    font-family: sans-serif;
+}
+
+#imageValue{
+    background-image: url(./Image/Fruitsveggiesbanner2_79468387.jpg);
+    height: 500px;
+    background-size: cover;
+}
+
+.flexBox{
+    display: flex;
+}
+
+.child-1{
+    width: 50%;
+}
+.child-2{
+    align-self: center;
+    text-align: center;
+}
+
+.child{
+    padding: 24px;
+}
+
+#about-img{
+    width: 100%;
+}
+
+/* .my-card{
+    /* margin: ; */
+    /* box-shadow: 0px 0px 10px black; */
+
+h2 , .r-font{
+    font-family: 'Righteous', cursive;
+}
+
+h3{
+    font-family: 'Kalam', cursive;
+    color: #95D850;
+    text-align: center;
+    font-weight: 700;
+}
+
+h2{
+    text-align: center;
+    font-size: 50px;
+}
+
+.test-img{
+    width: 50px;
+}
+
+.my-zindex-5{
+    z-index: 5;
+}
+
+.my-nav{
+    text-decoration: none;
+}
+.my-nav:hover{
+    color: #525151 !important;
+    text-decoration:underline;
+}
+
+.icon{
+    width: 30px;
+}
+
+.scaleImg img{
+    display: block;
+    margin: 0 auto;
+}
+
+
+.scaleImg img:hover{
+    animation: scale 1s forwards;
+}
+
+@keyframes scale {
+    from{
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.2);
+    }
+}
+
+.shaowd-mode{
+    box-shadow: 0px 0px 5px gray;
+}
+
+.star{
+    display: block;
+    width: 60px;
+    margin: 0 ;
+}
+
+.text-left{
+    text-align: left !important;
+}
+
+.square{
+    width: 50px;
+    height: 50px;
+}
+
+
+:link{
+    color: red !important;
+}
+.d-flex{
+    margin-left: 35%;
+}
+    </style>
+</head>
+<body>
+    <!-- NAVBAR PART - 1-->
+    <div class="container-fluid float-start px-0">
+        <nav
+          class="position-fixed navbar w-100 my-zindex-5 navbar-expand-lg navbar-light bg-light"
+        >
+          <div class="container-fluid">
+            <a class="navbar-brand r-font" href="#">GREENMARKET</a>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">FRUITS</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">SALADS</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">JUICES</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">MEATS</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">CONTACT US</a>
+                </li>
+              </ul>
+              <form class="d-flex">
+                <input
+                  class="form-control me-2"
+                  type="search"
+                  placeholder="Search"
+                  aria-label="Search"
+                />
+                <button class="btn btn-outline-success" type="submit">
+                  Search
+                </button>
+              </form>
+            </div>
+          </div>
+        </nav>
+      </div>
+    <!-- <div id="header">
+        <nav>
+            <div class="nav-bar">
+                <a class="nav-items" href="#">GREENMARKET</a>
+                <ul>
+                    <li><a href="#HOME">Home</a></li>
+                    <li><a href="#FRUITS">FRUITS</a></li>
+                    <li><a href="#SALADS">SALADS</a></li>
+                    <li><a href="#JUICES">JUICES</a></li>
+                    <li><a href="#MEATS">MEATS</a></li>
+                    <li><a href="#CONTACT US">CONTACT US</a></li>
+                </ul>
+            <form>    
+            </div>
+            <div class="search">
+                <input type="text" id="search" type="search" placeholder="Search">
+            <button type="submit" id = "search">Search</button>
+            </div>
+          </form>
+        </nav>
+    </div> -->
+
+    <!-- PART - 2 -->
+
+    <div id="Part2">
+        <img class="Part2-img" src="./assets/Vegetables.jpg" alt="Image of Vegetables and fruits">
+    </div>
+
+    <!-- PART - 3 -->
+
+     <div id="Part3">
+        <div id="Part3-img">
+            <img src="./assets/About-Us-PNG-Photos.png" alt="About Us">
+        </div>
+        <div id="Part3-content">
+            <h3 class="green" id="heading" >A Few Words About Our Store</h3>
+            <h2 class="black" >ABOUT US</h2>
+            <p>Grocmart is a family-owned store that has been offering quality products for your everyday<br/> life since 1999, while also providing superior service and competitive prices.</p>
+        </div>
+     </div>
+
+     <!-- PART - 4 -->
+
+     <div id="Part4">
+
+        <h3 class="green" >Fresh fruit & vegetables supplied to the catering industry</h3>
+        <h2 class="black">SERVICE</h1>
+
+        <div class="Part4-boxes">
+            <div class="Part4-box">
+                <h4>QUALITY PRODUCTS</h4>
+                <p>We work with the best suppliers to offer our customers the fresh grocery products of the highest
+                    quality.</p>
+            </div>
+            <div class="Part4-box">
+                <h4>AFFORDABLE PRICES</h4>
+                <p>Thanks to our affordable pricing policy, our customers don't have to overpay for the products they
+                    need.</p>
+            </div>
+            <div class="Part4-box">
+                <h4>FAST SHIPPING</h4>
+                <p>Our store offers fast worldwide shipping to all customers regardless of what and how much you order.
+                </p>
+            </div>
+            <div class="Part4-box">
+                <h4>OPEN 24/7</h4>
+                <p>Unlike other grocery shops, we are ready to serve you 24/7 and offer the best selection of groceries.
+                </p>
+            </div>
+        </div>    
+     </div>
+
+     <!-- PART - 5 -->
+
+    <div id="Part5">
+        <h3 class="green" >Latest Arrivals</h3>
+        <h2 class="black" >NEW PRODUCTS</h2>
+
+        <div class="Part5-product">
+            <div class="Part5-product1">
+                <img id="product-image" src="./assets/Banana.jpg" alt="Image of Banana">
+                <div class="content">
+                    <p>BANANAS</p>
+                    <img id="rating-image" src="https://www.pngplay.com/wp-content/uploads/6/Black-5-Star-Rating-Transparent-PNG.png" alt="Rating Image">
+                    <p>₹60</p>
+                </div>
+            </div>
+            <div class="Part5-product1">
+                <img id="product-image" src="https://tse1.mm.bing.net/th?id=OIP.ijhzQC4Vuon5frscpws6lAHaHK&pid=Api&rs=1&c=1&qlt=95&h=180" alt="strawberry Image">
+                <div class="content">
+                    <p>STRAWBERRIES</p>
+                    <img id="rating-image" src="https://www.pngplay.com/wp-content/uploads/6/Black-5-Star-Rating-Transparent-PNG.png" alt="Rating Image">
+                    <p>₹160</p>
+                </div>
+            </div>
+            <div class="Part5-product1">
+                <img id="product-image" src="http://www.pngall.com/wp-content/uploads/2016/05/Orange-Free-PNG-Image.png" alt="Orange Image">
+                <div class="content">
+                    <p>ORANGE</p>
+                    <img id="rating-image" src="https://www.pngplay.com/wp-content/uploads/6/Black-5-Star-Rating-Transparent-PNG.png" alt="Rating Image">
+                    <p>₹90</p>
+                </div>
+            </div>            
+            <div class="Part5-product1">
+                <img id="product-image" src="https://tse1.mm.bing.net/th?id=OIP.89bUikuFwRHC4aIIkfl2_QHaG1&pid=Api&P=0&h=180" alt="Cabbage Image">
+                <div class="content">
+                    <p>CABBAGE</p>
+                    <img id="rating-image" src="https://www.pngplay.com/wp-content/uploads/6/Black-5-Star-Rating-Transparent-PNG.png" alt="Rating Image">
+                    <p>₹30</p>
+                </div>
+            </div>            
+        </div>
+        <div class="Part5-product">
+            <div class="Part5-product1">
+                <img id="product-image" src="https://i.pinimg.com/originals/fe/d2/6d/fed26da97c5d28883d8dc8b9b3ca14c2.png" alt="Tomato Image">
+                <div class="content">
+                    <p>TOMATO</p>
+                    <img id="rating-image" src="https://www.pngplay.com/wp-content/uploads/6/Black-5-Star-Rating-Transparent-PNG.png" alt="Rating Image">
+                    <p>₹30</p>
+                </div>    
+            </div>  
+            <div class="Part5-product1">
+                <img id="product-image" src="https://vimafoods.com/wp-content/uploads/2020/05/mazorcas-maiz-choclo.jpg" alt="Corn Image">
+                <div class="content">
+                    <p>CORN</p>
+                    <img id="rating-image" src="https://www.pngplay.com/wp-content/uploads/6/Black-5-Star-Rating-Transparent-PNG.png" alt="Rating Image">
+                    <p>₹30</p>
+                </div>    
+            </div>  
+            <div class="Part5-product1">
+                <img id="product-image" src="https://1.bp.blogspot.com/-twpj0AZMsWo/VLJFTATb9tI/AAAAAAAAKpo/PuPhR0NfeP8/s1600/eggplant.jpg" alt="EggPlant Image">
+                <div class="content">
+                    <p>EGG PLANT</p>
+                    <img id="rating-image" src="https://www.pngplay.com/wp-content/uploads/6/Black-5-Star-Rating-Transparent-PNG.png" alt="Rating Image">
+                    <p>₹30</p>
+                </div>
+            </div>  
+            <div class="Part5-product1">
+                <img id="product-image" src="http://www.pngall.com/wp-content/uploads/2016/04/Carrot-PNG.png" alt="Carrot Image">
+                <div class="content">
+                    <p>CARROTS</p>
+                    <img id="rating-image" src="https://www.pngplay.com/wp-content/uploads/6/Black-5-Star-Rating-Transparent-PNG.png" alt="Rating Image">
+                    <p>₹30</p>
+                </div>
+            </div>  
+        </div>
+    </div>
+
+    <!-- PART - 6 -->
+
+    <div id="Part6">
+        <h3 class="green" >Latest Testimonials</h3>
+        <h2 class="black" >OUR CLIENTS</h2>
+        <div class="Part6-slide">
+            <div id="center" class="Part6-slide1">
+                <img src="./assets/Quotes.jpg" alt="quotes" width="200px">
+                <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Nulla quis lorem ut libero malesuada feugiat. 
+                 Curabitur non nulla sit amet nisl tempus convallis quis ac lectus.</p>
+            </div>
+            <div class="imgName">
+                <img src="https://tse1.mm.bing.net/th?id=OIP.a_C9v1H7RBbVyFjU4udThgHaKX&pid=Api&P=0&h=180" alt="Brandan Mccallum Client's image">
+                <p>Brandan Mccallum <br>Client</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PART - 7 -->
+
+    <div id="Part7">
+        <h3 class="green" >Latest News</h3>
+        <h1 class="black">Our Blog</h1>
+        <div id="Part7-blogs">
+            <div class="Part7-blog1">
+                <img src="https://bestlifehere.com/wp-content/uploads/sites/4/2018/10/iStock-871227828-1-1024x683.jpg" alt="Grocery Image">
+                <p>8 Useful Tips for Smart Grocery Shopping</p>
+                <p class="date">July 1,2020</p>
+            </div>
+            <div class="Part7-blog1">
+                <img src="https://tse2.explicit.bing.net/th?id=OIP.H3GudQQhJwRcKSJNNdo_ogHaFi&pid=Api&P=0&h=180" alt="Save money Image">
+                <p>How to save money when You shopping</p>
+                <p class="date" >June 10,2020</p>
+            </div>
+            <div class="Part7-blog1">
+                <img src="https://tse3.mm.bing.net/th?id=OIP.Kndviyfo1sdClGSkNM3CrAHaIV&pid=Api&P=0&h=180" alt="Save money Image">
+                <p>How to save money when You shopping</p>
+                <p class="date" >June 30, 2020</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PART-8 -->
+
+    <!-- <div id="Part8"> -->
+        <div id="footer1">
+            <div class="footer-list">
+                <h3 class="green" >SHOPPING GUIDE</h3><br/>
+                <a href="#FAQs">FAQs</a><br/><br/>
+                <a href="#Blog">Blog</a><br/><br/>
+                <a href="#Payment">Payment</a><br/><br/>
+                <a href="#Shipment">Shipment</a><br/><br/>
+                <a href="#Return Policy">Return Policy</a><br/><br/>
+            </div>
+            <div class="footer-list">
+                <h3 class="green" >INFORMATION</h3><br/>
+                <a href="#Site Map">Site Map</a><br/><br/>
+                <a href="#Search Terms">Search Terms</a><br/><br/>
+                <a href="#Advanced Search">Advanced Search<a><br/><br/>
+                <a href="#About Us">About Us</a><br/><br/>
+                <a href="#Suppliers">Suppliers</a><br/><br/>
+            </div>
+            <div class="footer-list">
+                <h3 class="green" >CONTACT US</h3>
+                <a href="#">klbTheme, 789 Main rd,Anytown,CA 12345 USA</a><br/><br/>
+                <a href="#">+ 888 456-7890</a><br/><br/>
+                <a href="#">greenmarket@gmail.com</a><br/><br/>
+                <a href="#">Shipment</a><br/><br/>
+                <a href="#">Return Policy</a><br/><br/>
+            </div>
+        </div>
+        <div id="footer2">
+            <img src="https://www.applezein.net/wp-content/uploads/2019/05/Schermata-2019-05-09-alle-20.47.19.png" alt="FaceBook Image">
+            <img src="https://tse4.mm.bing.net/th?id=OIP.iZZaE3iVldyGYE9OGnSrkAHaEx&pid=Api&P=0&h=180" alt="G+ Image">
+            <img src="https://clipartcraft.com/images/instagram-logo-transparent-background-2.png" alt="Instagram Image">
+            <img src="https://1.bp.blogspot.com/-qdRfUNOtjkM/XeI_00z9pzI/AAAAAAAAF4E/FeD2SvVFnKUjPAKQ_cNM6-D2ahjKb0HkQCLcBGAsYHQ/s1600/Youtube-Icon-square-2340x2340-2.png" alt="Youtube Image">
+        </div>
+    <!-- </div> -->
+    <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"
+  ></script>
+
+</body>
+</html>
